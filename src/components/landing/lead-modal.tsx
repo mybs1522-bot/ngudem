@@ -157,8 +157,8 @@ function LeadModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }
                   <div className="flex-1 p-3 rounded-2xl bg-gradient-to-br from-zinc-900 to-zinc-800 relative overflow-hidden">
                     <div className="absolute inset-0 bg-[linear-gradient(transparent_49%,rgba(255,255,255,0.03)_50%,transparent_51%)] bg-[size:100%_4px] pointer-events-none" />
                     <div className="relative">
-                      <div className="text-[10px] font-bold uppercase tracking-widest text-zinc-500 flex items-center gap-1">
-                        <Clock className="w-3 h-3" /> Offer Ends
+                      <div className="text-[9px] font-bold uppercase tracking-widest text-zinc-500 flex items-center gap-1">
+                        <Clock className="w-3 h-3 shrink-0" /> Applications closing in
                       </div>
                       <div className="flex items-center gap-1 mt-1 font-mono">
                         <span className="bg-red-500/20 text-red-400 px-1.5 py-0.5 rounded-md text-lg font-black tabular-nums">{pad(h)}</span>
@@ -172,7 +172,7 @@ function LeadModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }
                 </div>
 
                 {/* Pro Price Drop Animation */}
-                <div className="relative h-[60px] flex items-center justify-center mb-6">
+                <div className="relative h-[60px] flex items-center justify-center mb-1">
                   <AnimatePresence mode="popLayout">
                     {!showRealPrice ? (
                       <motion.div
@@ -232,6 +232,10 @@ function LeadModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }
                       />
                     )}
                   </AnimatePresence>
+                </div>
+
+                <div className="text-center text-[10px] font-semibold text-zinc-400 mb-5 uppercase tracking-wider">
+                  One-Time, No extra charges
                 </div>
 
                 {/* Form or success */}

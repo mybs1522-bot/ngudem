@@ -25,8 +25,8 @@ export function PosterSection() {
               <div className="w-10 h-10 rounded-full border border-[#967C55] flex items-center justify-center text-[#967C55]">
                 <Armchair className="w-5 h-5" />
               </div>
-              <span className="text-sm font-bold tracking-[0.2em] text-[#2A2A2A]">
-                DESIGN SPACES. WE&apos;LL BRING YOU <span className="text-[#967C55]">CLIENTS.</span>
+              <span className="text-xs sm:text-sm font-bold tracking-[0.15em] sm:tracking-[0.2em] text-[#2A2A2A] uppercase">
+                Before you design spaces, <span className="text-[#967C55]">You need quality clients.</span>
               </span>
             </div>
 

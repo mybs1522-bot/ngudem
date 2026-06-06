@@ -1,4 +1,5 @@
 import { HeroSection } from "@/components/landing/hero-section";
+import { StickyCTA } from "@/components/landing/sticky-cta";
 import { PosterSection } from "@/components/landing/poster-section";
 import { PainSection } from "@/components/landing/pain-section";
 import { SolutionSection } from "@/components/landing/solution-section";
@@ -14,6 +15,7 @@ export default function Home() {
   return (
     <LeadModalProvider>
       <main className="flex flex-col min-h-screen">
+        <StickyCTA />
         <HeroSection />
         <PosterSection />
         <PainSection />

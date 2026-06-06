@@ -96,7 +96,7 @@ const ANIMATIONS = {
       opacity: 0,
       transition: { duration: 0.2 },
     },
-  },
+  } as Variants,
   item: {
     hidden: { opacity: 0, y: 20, filter: 'blur(10px)' },
     visible: {
@@ -106,7 +106,7 @@ const ANIMATIONS = {
       transition: { type: 'spring', stiffness: 100, damping: 20 },
     },
     exit: { opacity: 0, y: -10, filter: 'blur(5px)' },
-  },
+  } as Variants,
   image: (isLeft: boolean): Variants => ({
     initial: {
       opacity: 0,

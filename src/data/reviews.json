@@ -1,0 +1,1532 @@
+[
+  {
+    "name": "Sarah Jenkins",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I was super skeptical because I've taken other design courses that were just fluff. But Ohman actually breaks down the Coohom 3D rendering part so well! I literally used this to plan my own living room renovation and saved thousands."
+  },
+  {
+    "name": "Michael T.",
+    "rating": 5,
+    "date": "1 month ago",
+    "text": "The module on pricing your services was a game-changer. I always struggled with how much to charge clients for 3D renderings and consultations. Landed my first paying client last week and used the exact pricing structure taught here."
+  },
+  {
+    "name": "Emily R.",
+    "rating": 4,
+    "date": "2 months ago",
+    "text": "Very detailed and practical. The only reason I gave 4 stars instead of 5 is that I wish there were more examples on small apartment spaces, but the color alchemy section is brilliant."
+  },
+  {
+    "name": "David Chen",
+    "rating": 5,
+    "date": "2 months ago",
+    "text": "Ohman Atwani is a fantastic instructor. He doesn't just read off slides; he actually shows you the software. The section on architectural flaws helped me figure out what to do with an awkwardly low ceiling in my basement project."
+  },
+  {
+    "name": "Jessica M.",
+    "rating": 5,
+    "date": "3 months ago",
+    "text": "I'm a real estate agent and I took this course to help my clients visualize staging. The 3D panoramas feature is mind-blowing. My clients are so impressed when I show them what the house *could* look like."
+  },
+  {
+    "name": "Amanda L.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "Finally! A course that explains standard furniture dimensions and clearance spaces clearly. No more guessing if a sofa will fit or if there's enough room to walk around the kitchen island."
+  },
+  {
+    "name": "Robert K.",
+    "rating": 5,
+    "date": "5 months ago",
+    "text": "Worth every penny. The Coohom tutorial alone is worth the price of admission. It's so much easier than AutoCAD or SketchUp for quick interior mockups."
+  },
+  {
+    "name": "Olivia P.",
+    "rating": 5,
+    "date": "6 months ago",
+    "text": "I loved the step-by-step approach. It really does take you from absolute basics to feeling like you can actually charge for this. The community resources are great too."
+  },
+  {
+    "name": "James W.",
+    "rating": 4,
+    "date": "6 months ago",
+    "text": "Great content, well-paced. The audio quality in a couple of the early videos was a bit echoey, but the information was solid. Highly recommend for beginners."
+  },
+  {
+    "name": "Sophia H.",
+    "rating": 5,
+    "date": "7 months ago",
+    "text": "The color psychology lesson blew my mind. I completely repainted my home office based on what I learned, and it honestly feels like a completely different, much more productive space."
+  },
+  {
+    "name": "Daniel F.",
+    "rating": 5,
+    "date": "8 months ago",
+    "text": "I've always had an 'eye' for design but lacked the technical skills. This bridged the gap for me perfectly. I now understand *why* certain things look good together."
+  },
+  {
+    "name": "Chloe B.",
+    "rating": 5,
+    "date": "8 months ago",
+    "text": "Ohman's teaching style is so reassuring and clear. I thought 3D rendering would be way too technical for me, but he made it seem like playing a video game. So fun!"
+  },
+  {
+    "name": "William S.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "If you want to start a side hustle in interior design, this is the blueprint. It doesn't waste time on overly academic theory, just what you need to know to make money."
+  },
+  {
+    "name": "Mia D.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "I bought this for a DIY home project and ended up deciding to make a career out of it. The section on building a portfolio is exactly what I needed to get started."
+  },
+  {
+    "name": "Ethan G.",
+    "rating": 4,
+    "date": "10 months ago",
+    "text": "Solid course. It covers a lot of ground quickly. I had to pause and re-watch the floor planning sections a few times to grasp the architectural symbols, but it's very comprehensive."
+  },
+  {
+    "name": "Steven H.",
+    "rating": 5,
+    "date": "10 months ago",
+    "text": "As a creative professional, I found this course valuable. The part about lighting design was definitely my favorite."
+  },
+  {
+    "name": "John B.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was game-changing. I already feel confident charging what I'm worth."
+  },
+  {
+    "name": "Addison W.",
+    "rating": 4,
+    "date": "5 months ago",
+    "text": "As a stay-at-home mom, I found this course incredibly clear. The part about focal points was definitely my favorite."
+  },
+  {
+    "name": "George Z.",
+    "rating": 4,
+    "date": "14 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on clearance spaces and handling low ceilings gave me the exact skills I needed to know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Timothy S.",
+    "rating": 4,
+    "date": "4 months ago",
+    "text": "Highly recommend! Very practical content and delivery. focal points was what I needed most."
+  },
+  {
+    "name": "Zoe W.",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained rhythm and repetition finally made sense to me. As a real estate agent, I am very impressed."
+  },
+  {
+    "name": "Evelyn T.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained finding and retaining clients finally made sense to me. As a creative professional, I am very impressed."
+  },
+  {
+    "name": "Addison M.",
+    "rating": 5,
+    "date": "14 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained handling low ceilings finally made sense to me. As a design enthusiast, I am very impressed."
+  },
+  {
+    "name": "Jeffrey D.",
+    "rating": 5,
+    "date": "5 months ago",
+    "text": "Highly recommend! Very fantastic content and delivery. 360° panoramas was what I needed most."
+  },
+  {
+    "name": "Avery H.",
+    "rating": 5,
+    "date": "7 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on pricing my services and door treatments gave me the exact skills I needed to landed my first paying client."
+  },
+  {
+    "name": "John C.",
+    "rating": 4,
+    "date": "3 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was eye-opening. I already feel confident charging what I'm worth."
+  },
+  {
+    "name": "Ella Y.",
+    "rating": 5,
+    "date": "3 months ago",
+    "text": "I was struggling with understanding clearance space, but this course made it so easy. Now I can finally create realistic 3D mockups."
+  },
+  {
+    "name": "Nicholas F.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "This course completely changed how I look at handling low ceilings. Ohman is incredibly clear!"
+  },
+  {
+    "name": "Emily N.",
+    "rating": 5,
+    "date": "3 months ago",
+    "text": "Highly recommend! Very eye-opening content and delivery. design principles was what I needed most."
+  },
+  {
+    "name": "Paul K.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "As a design enthusiast, I found this course easy to follow. The part about color psychology was definitely my favorite."
+  },
+  {
+    "name": "Audrey G.",
+    "rating": 5,
+    "date": "3 months ago",
+    "text": "If you want to understand design principles, this is it. It is comprehensive and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Stella H.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "I was struggling with pricing my services, but this course made it so easy. Now I impress my real estate clients easily."
+  },
+  {
+    "name": "David S.",
+    "rating": 5,
+    "date": "16 days ago",
+    "text": "Best investment I made! The Coohom tutorial was game-changing. I already create professional floor plans."
+  },
+  {
+    "name": "Olivia B.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I didn't expect it to be this detailed! The lessons on wall treatments and standard furniture dimensions gave me the exact skills I needed to can finally create realistic 3D mockups."
+  },
+  {
+    "name": "Riley L.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I was struggling with arranging furniture, but this course made it so easy. Now I saved thousands on my own renovation."
+  },
+  {
+    "name": "Addison Q.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I really loved the section on lighting design. It helped me so much—I started my own side hustle."
+  },
+  {
+    "name": "Hazel Z.",
+    "rating": 4,
+    "date": "3 weeks ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on standard furniture dimensions is a masterclass."
+  },
+  {
+    "name": "Jacob Q.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "As a stay-at-home mom, I found this course eye-opening. The part about handling low ceilings was definitely my favorite."
+  },
+  {
+    "name": "Charlotte O.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "I really loved the section on overcoming architectural defects. It helped me so much—I impress my real estate clients easily."
+  },
+  {
+    "name": "Olivia F.",
+    "rating": 5,
+    "date": "10 months ago",
+    "text": "Best investment I made! The Coohom tutorial was valuable. I already know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Frank G.",
+    "rating": 4,
+    "date": "4 days ago",
+    "text": "Best investment I made! The Coohom tutorial was eye-opening. I already know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Nicholas Y.",
+    "rating": 4,
+    "date": "3 weeks ago",
+    "text": "If you want to understand finding and retaining clients, this is it. It is incredibly clear and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Larry F.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I really loved the section on wall treatments. It helped me so much—I stop second-guessing my color choices."
+  },
+  {
+    "name": "Amanda N.",
+    "rating": 5,
+    "date": "17 days ago",
+    "text": "If you want to understand clearance spaces, this is it. It is valuable and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Leah U.",
+    "rating": 5,
+    "date": "3 days ago",
+    "text": "Highly recommend! Very practical content and delivery. warm vs cool tones was what I needed most."
+  },
+  {
+    "name": "Samuel C.",
+    "rating": 5,
+    "date": "6 days ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on focal points is a masterclass."
+  },
+  {
+    "name": "Scott D.",
+    "rating": 5,
+    "date": "8 months ago",
+    "text": "Best investment I made! The Coohom tutorial was practical. I already saved thousands on my own renovation."
+  },
+  {
+    "name": "Penelope T.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I didn't expect it to be this detailed! The lessons on rhythm and repetition and color psychology gave me the exact skills I needed to stop second-guessing my color choices."
+  },
+  {
+    "name": "Amelia G.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "Best investment I made! The Coohom tutorial was well worth it. I already saved thousands on my own renovation."
+  },
+  {
+    "name": "Justin S.",
+    "rating": 5,
+    "date": "7 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on color alchemy and rhythm and repetition gave me the exact skills I needed to impress my real estate clients easily."
+  },
+  {
+    "name": "Avery C.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "If you want to understand pricing my services, this is it. It is brilliant and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Jeffrey P.",
+    "rating": 5,
+    "date": "13 days ago",
+    "text": "Best investment I made! The Coohom tutorial was fantastic. I already redesigned my living room beautifully."
+  },
+  {
+    "name": "Timothy M.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "As a contractor, I found this course practical. The part about pricing my services was definitely my favorite."
+  },
+  {
+    "name": "James S.",
+    "rating": 5,
+    "date": "9 days ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on door treatments is a masterclass."
+  },
+  {
+    "name": "Samantha B.",
+    "rating": 5,
+    "date": "11 days ago",
+    "text": "Highly recommend! Very eye-opening content and delivery. design principles was what I needed most."
+  },
+  {
+    "name": "Ryan A.",
+    "rating": 5,
+    "date": "8 months ago",
+    "text": "This course completely changed how I look at color psychology. Ohman is brilliant!"
+  },
+  {
+    "name": "Victoria C.",
+    "rating": 4,
+    "date": "2 days ago",
+    "text": "I really loved the section on door treatments. It helped me so much—I saved thousands on my own renovation."
+  },
+  {
+    "name": "Raymond Y.",
+    "rating": 4,
+    "date": "3 weeks ago",
+    "text": "If you want to understand design principles, this is it. It is fantastic and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Gregory Q.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I really loved the section on building a portfolio. It helped me so much—I impress my real estate clients easily."
+  },
+  {
+    "name": "Eleanor H.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Highly recommend! Very brilliant content and delivery. handling low ceilings was what I needed most."
+  },
+  {
+    "name": "Hannah I.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "I was struggling with pricing my services, but this course made it so easy. Now I saved thousands on my own renovation."
+  },
+  {
+    "name": "Matthew K.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "If you want to understand color psychology, this is it. It is eye-opening and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Daniel I.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I really loved the section on finding and retaining clients. It helped me so much—I communicate value to clients effectively."
+  },
+  {
+    "name": "Sofia X.",
+    "rating": 5,
+    "date": "19 days ago",
+    "text": "This course completely changed how I look at warm vs cool tones. Ohman is brilliant!"
+  },
+  {
+    "name": "Michael T.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was brilliant. I already feel confident charging what I'm worth."
+  },
+  {
+    "name": "Jessica Q.",
+    "rating": 5,
+    "date": "2 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on standard furniture dimensions and color psychology gave me the exact skills I needed to know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Mark Z.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was valuable. I already understand standard architectural drawings."
+  },
+  {
+    "name": "Claire Y.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "I really loved the section on overcoming architectural defects. It helped me so much—I understand standard architectural drawings."
+  },
+  {
+    "name": "Ella Z.",
+    "rating": 5,
+    "date": "5 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on wall treatments is a masterclass."
+  },
+  {
+    "name": "Kevin H.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I really loved the section on color alchemy. It helped me so much—I started my own side hustle."
+  },
+  {
+    "name": "Addison V.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was brilliant. I already impress my real estate clients easily."
+  },
+  {
+    "name": "Hannah K.",
+    "rating": 5,
+    "date": "14 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained handling low ceilings finally made sense to me. As a contractor, I am very impressed."
+  },
+  {
+    "name": "Avery J.",
+    "rating": 5,
+    "date": "13 days ago",
+    "text": "This course completely changed how I look at architectural symbols. Ohman is brilliant!"
+  },
+  {
+    "name": "Mark L.",
+    "rating": 4,
+    "date": "1 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained pricing my services finally made sense to me. As a creative professional, I am very impressed."
+  },
+  {
+    "name": "Hazel O.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I was struggling with fixing awkwardly shaped rooms, but this course made it so easy. Now I saved thousands on my own renovation."
+  },
+  {
+    "name": "Mia C.",
+    "rating": 5,
+    "date": "13 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on architectural symbols and focal points gave me the exact skills I needed to feel confident charging what I'm worth."
+  },
+  {
+    "name": "Madison R.",
+    "rating": 5,
+    "date": "18 days ago",
+    "text": "This course completely changed how I look at finding and retaining clients. Ohman is brilliant!"
+  },
+  {
+    "name": "Avery N.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on color alchemy is a masterclass."
+  },
+  {
+    "name": "Jacob S.",
+    "rating": 5,
+    "date": "20 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained 360° panoramas finally made sense to me. As a contractor, I am very impressed."
+  },
+  {
+    "name": "Matthew E.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "If you want to understand design principles, this is it. It is game-changing and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Michael V.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "As a stay-at-home mom, I found this course practical. The part about color alchemy was definitely my favorite."
+  },
+  {
+    "name": "Jacob C.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Highly recommend! Very practical content and delivery. lighting design was what I needed most."
+  },
+  {
+    "name": "Samuel W.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on floor planning is a masterclass."
+  },
+  {
+    "name": "Michael X.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "I really loved the section on pricing my services. It helped me so much—I feel confident charging what I'm worth."
+  },
+  {
+    "name": "Leah V.",
+    "rating": 5,
+    "date": "5 months ago",
+    "text": "Highly recommend! Very well worth it content and delivery. architectural symbols was what I needed most."
+  },
+  {
+    "name": "Justin U.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "Highly recommend! Very easy to follow content and delivery. color psychology was what I needed most."
+  },
+  {
+    "name": "Isabella C.",
+    "rating": 5,
+    "date": "3 days ago",
+    "text": "I was struggling with communicating with clients, but this course made it so easy. Now I understand standard architectural drawings."
+  },
+  {
+    "name": "Michael J.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I was struggling with fixing awkwardly shaped rooms, but this course made it so easy. Now I communicate value to clients effectively."
+  },
+  {
+    "name": "Scott Z.",
+    "rating": 5,
+    "date": "2 months ago",
+    "text": "Highly recommend! Very game-changing content and delivery. color psychology was what I needed most."
+  },
+  {
+    "name": "Sophia P.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on 360° panoramas is a masterclass."
+  },
+  {
+    "name": "Avery M.",
+    "rating": 4,
+    "date": "2 days ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on door treatments is a masterclass."
+  },
+  {
+    "name": "Mark E.",
+    "rating": 5,
+    "date": "6 days ago",
+    "text": "This course completely changed how I look at finding and retaining clients. Ohman is eye-opening!"
+  },
+  {
+    "name": "Matthew G.",
+    "rating": 5,
+    "date": "1 days ago",
+    "text": "Best investment I made! The Coohom tutorial was brilliant. I already started my own side hustle."
+  },
+  {
+    "name": "Aubrey B.",
+    "rating": 5,
+    "date": "6 days ago",
+    "text": "This course completely changed how I look at finding and retaining clients. Ohman is brilliant!"
+  },
+  {
+    "name": "Madison T.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "As a design enthusiast, I found this course easy to follow. The part about clearance spaces was definitely my favorite."
+  },
+  {
+    "name": "Samantha O.",
+    "rating": 5,
+    "date": "11 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on 360° panoramas and color psychology gave me the exact skills I needed to understand exactly where to place furniture."
+  },
+  {
+    "name": "Claire F.",
+    "rating": 5,
+    "date": "18 days ago",
+    "text": "Best investment I made! The Coohom tutorial was practical. I already redesigned my living room beautifully."
+  },
+  {
+    "name": "Scott I.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Highly recommend! Very well worth it content and delivery. door treatments was what I needed most."
+  },
+  {
+    "name": "Ava G.",
+    "rating": 5,
+    "date": "6 months ago",
+    "text": "I was struggling with communicating with clients, but this course made it so easy. Now I feel confident charging what I'm worth."
+  },
+  {
+    "name": "Sofia Z.",
+    "rating": 5,
+    "date": "10 days ago",
+    "text": "This course completely changed how I look at 360° panoramas. Ohman is comprehensive!"
+  },
+  {
+    "name": "Gregory D.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I was struggling with understanding clearance space, but this course made it so easy. Now I stop second-guessing my color choices."
+  },
+  {
+    "name": "Natalie F.",
+    "rating": 5,
+    "date": "2 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on building a portfolio and wall treatments gave me the exact skills I needed to redesigned my living room beautifully."
+  },
+  {
+    "name": "Kenneth V.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I was struggling with communicating with clients, but this course made it so easy. Now I impress my real estate clients easily."
+  },
+  {
+    "name": "Joshua X.",
+    "rating": 5,
+    "date": "13 days ago",
+    "text": "As a property flipper, I found this course game-changing. The part about standard furniture dimensions was definitely my favorite."
+  },
+  {
+    "name": "Steven G.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I was struggling with choosing the right colors, but this course made it so easy. Now I feel confident charging what I'm worth."
+  },
+  {
+    "name": "Patrick Q.",
+    "rating": 5,
+    "date": "16 days ago",
+    "text": "I really loved the section on warm vs cool tones. It helped me so much—I impress my real estate clients easily."
+  },
+  {
+    "name": "Steven Y.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on pricing my services and pricing my services gave me the exact skills I needed to feel confident charging what I'm worth."
+  },
+  {
+    "name": "Leah C.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Highly recommend! Very comprehensive content and delivery. pricing my services was what I needed most."
+  },
+  {
+    "name": "George Y.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was valuable. I already started my own side hustle."
+  },
+  {
+    "name": "Sofia B.",
+    "rating": 5,
+    "date": "12 days ago",
+    "text": "If you want to understand architectural symbols, this is it. It is comprehensive and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Evelyn T.",
+    "rating": 5,
+    "date": "10 months ago",
+    "text": "If you want to understand overcoming architectural defects, this is it. It is incredibly clear and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Jacob N.",
+    "rating": 5,
+    "date": "10 months ago",
+    "text": "I really loved the section on color psychology. It helped me so much—I know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Brooklyn E.",
+    "rating": 5,
+    "date": "8 months ago",
+    "text": "Highly recommend! Very easy to follow content and delivery. finding and retaining clients was what I needed most."
+  },
+  {
+    "name": "Stephen I.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was comprehensive. I already redesigned my living room beautifully."
+  },
+  {
+    "name": "Addison F.",
+    "rating": 4,
+    "date": "3 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was eye-opening. I already redesigned my living room beautifully."
+  },
+  {
+    "name": "Jeffrey W.",
+    "rating": 5,
+    "date": "19 days ago",
+    "text": "As a furniture store owner, I found this course brilliant. The part about lighting design was definitely my favorite."
+  },
+  {
+    "name": "Amanda I.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "If you want to understand handling low ceilings, this is it. It is fantastic and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Olivia U.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I didn't expect it to be this detailed! The lessons on handling low ceilings and 3D rendering with Coohom gave me the exact skills I needed to create professional floor plans."
+  },
+  {
+    "name": "Aria T.",
+    "rating": 4,
+    "date": "4 days ago",
+    "text": "I really loved the section on 360° panoramas. It helped me so much—I feel confident charging what I'm worth."
+  },
+  {
+    "name": "Andrew Z.",
+    "rating": 5,
+    "date": "12 days ago",
+    "text": "I was struggling with knowing how to start a business, but this course made it so easy. Now I know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Jessica B.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained clearance spaces finally made sense to me. As a contractor, I am very impressed."
+  },
+  {
+    "name": "Ethan R.",
+    "rating": 5,
+    "date": "19 days ago",
+    "text": "As a furniture store owner, I found this course practical. The part about handling low ceilings was definitely my favorite."
+  },
+  {
+    "name": "Emma S.",
+    "rating": 5,
+    "date": "15 days ago",
+    "text": "I was struggling with finding my design style, but this course made it so easy. Now I saved thousands on my own renovation."
+  },
+  {
+    "name": "Joshua U.",
+    "rating": 5,
+    "date": "3 months ago",
+    "text": "Highly recommend! Very easy to follow content and delivery. architectural symbols was what I needed most."
+  },
+  {
+    "name": "Avery F.",
+    "rating": 5,
+    "date": "10 months ago",
+    "text": "If you want to understand standard furniture dimensions, this is it. It is valuable and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Aubrey Q.",
+    "rating": 5,
+    "date": "10 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained pricing my services finally made sense to me. As a architecture student, I am very impressed."
+  },
+  {
+    "name": "Natalie L.",
+    "rating": 5,
+    "date": "10 months ago",
+    "text": "I was struggling with choosing the right colors, but this course made it so easy. Now I communicate value to clients effectively."
+  },
+  {
+    "name": "Evelyn M.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I was struggling with pricing my services, but this course made it so easy. Now I can finally create realistic 3D mockups."
+  },
+  {
+    "name": "Eric Z.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I really loved the section on building a portfolio. It helped me so much—I understand standard architectural drawings."
+  },
+  {
+    "name": "Riley R.",
+    "rating": 5,
+    "date": "14 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained floor planning finally made sense to me. As a contractor, I am very impressed."
+  },
+  {
+    "name": "Stephen N.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "This course completely changed how I look at rhythm and repetition. Ohman is game-changing!"
+  },
+  {
+    "name": "Victoria F.",
+    "rating": 4,
+    "date": "4 months ago",
+    "text": "Best investment I made! The Coohom tutorial was brilliant. I already understand standard architectural drawings."
+  },
+  {
+    "name": "Camila R.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "This course completely changed how I look at handling low ceilings. Ohman is game-changing!"
+  },
+  {
+    "name": "John X.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I didn't expect it to be this detailed! The lessons on 3D rendering with Coohom and 3D rendering with Coohom gave me the exact skills I needed to redesigned my living room beautifully."
+  },
+  {
+    "name": "Audrey V.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "This course completely changed how I look at color psychology. Ohman is brilliant!"
+  },
+  {
+    "name": "Harper J.",
+    "rating": 5,
+    "date": "5 days ago",
+    "text": "This course completely changed how I look at pricing my services. Ohman is brilliant!"
+  },
+  {
+    "name": "Emily Z.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I was struggling with pricing my services, but this course made it so easy. Now I communicate value to clients effectively."
+  },
+  {
+    "name": "Gary B.",
+    "rating": 4,
+    "date": "2 months ago",
+    "text": "As a aspiring interior designer, I found this course incredibly clear. The part about color alchemy was definitely my favorite."
+  },
+  {
+    "name": "Natalie U.",
+    "rating": 5,
+    "date": "12 days ago",
+    "text": "Highly recommend! Very incredibly clear content and delivery. warm vs cool tones was what I needed most."
+  },
+  {
+    "name": "Samuel G.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I really loved the section on pricing my services. It helped me so much—I create professional floor plans."
+  },
+  {
+    "name": "Jessica L.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was fantastic. I already understand exactly where to place furniture."
+  },
+  {
+    "name": "Emma G.",
+    "rating": 5,
+    "date": "15 days ago",
+    "text": "This course completely changed how I look at floor planning. Ohman is eye-opening!"
+  },
+  {
+    "name": "Zoe Y.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "If you want to understand floor planning, this is it. It is valuable and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Lily N.",
+    "rating": 5,
+    "date": "7 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on 3D rendering with Coohom is a masterclass."
+  },
+  {
+    "name": "Ryan G.",
+    "rating": 5,
+    "date": "11 months ago",
+    "text": "Best investment I made! The Coohom tutorial was game-changing. I already impress my real estate clients easily."
+  },
+  {
+    "name": "Grace C.",
+    "rating": 5,
+    "date": "18 days ago",
+    "text": "This course completely changed how I look at wall treatments. Ohman is valuable!"
+  },
+  {
+    "name": "Ava B.",
+    "rating": 4,
+    "date": "11 months ago",
+    "text": "This course completely changed how I look at rhythm and repetition. Ohman is brilliant!"
+  },
+  {
+    "name": "Nicholas S.",
+    "rating": 4,
+    "date": "20 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained architectural symbols finally made sense to me. As a contractor, I am very impressed."
+  },
+  {
+    "name": "Kenneth D.",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "Highly recommend! Very game-changing content and delivery. floor planning was what I needed most."
+  },
+  {
+    "name": "George Z.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained rhythm and repetition finally made sense to me. As a contractor, I am very impressed."
+  },
+  {
+    "name": "Aubrey C.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "As a architecture student, I found this course incredibly clear. The part about floor planning was definitely my favorite."
+  },
+  {
+    "name": "Samuel B.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on handling low ceilings and 360° panoramas gave me the exact skills I needed to know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Samuel G.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I was struggling with understanding clearance space, but this course made it so easy. Now I impress my real estate clients easily."
+  },
+  {
+    "name": "Emma B.",
+    "rating": 5,
+    "date": "8 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained color psychology finally made sense to me. As a aspiring interior designer, I am very impressed."
+  },
+  {
+    "name": "Victoria V.",
+    "rating": 5,
+    "date": "20 days ago",
+    "text": "If you want to understand standard furniture dimensions, this is it. It is incredibly clear and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Lillian F.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "As a creative professional, I found this course eye-opening. The part about warm vs cool tones was definitely my favorite."
+  },
+  {
+    "name": "Emily Y.",
+    "rating": 4,
+    "date": "11 months ago",
+    "text": "I was struggling with using complex 3D software, but this course made it so easy. Now I know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Samantha S.",
+    "rating": 4,
+    "date": "10 months ago",
+    "text": "If you want to understand lighting design, this is it. It is fantastic and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "James T.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on color psychology and clearance spaces gave me the exact skills I needed to know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Scarlett U.",
+    "rating": 4,
+    "date": "5 months ago",
+    "text": "Highly recommend! Very game-changing content and delivery. building a portfolio was what I needed most."
+  },
+  {
+    "name": "Claire C.",
+    "rating": 5,
+    "date": "17 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained design principles finally made sense to me. As a stay-at-home mom, I am very impressed."
+  },
+  {
+    "name": "William P.",
+    "rating": 4,
+    "date": "3 months ago",
+    "text": "Best investment I made! The Coohom tutorial was brilliant. I already saved thousands on my own renovation."
+  },
+  {
+    "name": "David M.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "Highly recommend! Very game-changing content and delivery. lighting design was what I needed most."
+  },
+  {
+    "name": "Hannah N.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Highly recommend! Very incredibly clear content and delivery. color psychology was what I needed most."
+  },
+  {
+    "name": "Mia W.",
+    "rating": 5,
+    "date": "11 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained warm vs cool tones finally made sense to me. As a furniture store owner, I am very impressed."
+  },
+  {
+    "name": "Andrew B.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "As a furniture store owner, I found this course eye-opening. The part about wall treatments was definitely my favorite."
+  },
+  {
+    "name": "Kevin Z.",
+    "rating": 5,
+    "date": "16 days ago",
+    "text": "As a stay-at-home mom, I found this course fantastic. The part about architectural symbols was definitely my favorite."
+  },
+  {
+    "name": "Hannah C.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I was struggling with communicating with clients, but this course made it so easy. Now I understand exactly where to place furniture."
+  },
+  {
+    "name": "Joshua C.",
+    "rating": 5,
+    "date": "5 days ago",
+    "text": "This course completely changed how I look at door treatments. Ohman is comprehensive!"
+  },
+  {
+    "name": "Zoe P.",
+    "rating": 5,
+    "date": "5 days ago",
+    "text": "This course completely changed how I look at design principles. Ohman is easy to follow!"
+  },
+  {
+    "name": "Paul V.",
+    "rating": 5,
+    "date": "5 days ago",
+    "text": "As a architecture student, I found this course comprehensive. The part about focal points was definitely my favorite."
+  },
+  {
+    "name": "Amelia M.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "I really loved the section on floor planning. It helped me so much—I know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Jeffrey F.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "As a DIY homeowner, I found this course practical. The part about architectural symbols was definitely my favorite."
+  },
+  {
+    "name": "Charlotte T.",
+    "rating": 5,
+    "date": "7 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained wall treatments finally made sense to me. As a architecture student, I am very impressed."
+  },
+  {
+    "name": "Daniel T.",
+    "rating": 4,
+    "date": "6 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on rhythm and repetition is a masterclass."
+  },
+  {
+    "name": "Paul F.",
+    "rating": 4,
+    "date": "5 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on standard furniture dimensions and wall treatments gave me the exact skills I needed to know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Anthony F.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I didn't expect it to be this detailed! The lessons on 360° panoramas and color alchemy gave me the exact skills I needed to can finally create realistic 3D mockups."
+  },
+  {
+    "name": "Mark J.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "As a creative professional, I found this course brilliant. The part about 360° panoramas was definitely my favorite."
+  },
+  {
+    "name": "Riley S.",
+    "rating": 5,
+    "date": "9 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on focal points and color psychology gave me the exact skills I needed to can finally create realistic 3D mockups."
+  },
+  {
+    "name": "Scarlett M.",
+    "rating": 5,
+    "date": "18 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on focal points and 3D rendering with Coohom gave me the exact skills I needed to understand standard architectural drawings."
+  },
+  {
+    "name": "Gary W.",
+    "rating": 5,
+    "date": "15 days ago",
+    "text": "I really loved the section on building a portfolio. It helped me so much—I feel confident charging what I'm worth."
+  },
+  {
+    "name": "Larry U.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "Highly recommend! Very game-changing content and delivery. focal points was what I needed most."
+  },
+  {
+    "name": "Matthew R.",
+    "rating": 5,
+    "date": "13 days ago",
+    "text": "As a furniture store owner, I found this course incredibly clear. The part about standard furniture dimensions was definitely my favorite."
+  },
+  {
+    "name": "Aria Y.",
+    "rating": 5,
+    "date": "20 days ago",
+    "text": "I really loved the section on design principles. It helped me so much—I redesigned my living room beautifully."
+  },
+  {
+    "name": "Justin T.",
+    "rating": 4,
+    "date": "5 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained focal points finally made sense to me. As a stay-at-home mom, I am very impressed."
+  },
+  {
+    "name": "Eric K.",
+    "rating": 5,
+    "date": "11 months ago",
+    "text": "I really loved the section on handling low ceilings. It helped me so much—I create professional floor plans."
+  },
+  {
+    "name": "Penelope F.",
+    "rating": 5,
+    "date": "5 days ago",
+    "text": "I really loved the section on 3D rendering with Coohom. It helped me so much—I know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Nora S.",
+    "rating": 4,
+    "date": "2 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on focal points is a masterclass."
+  },
+  {
+    "name": "Steven B.",
+    "rating": 5,
+    "date": "6 months ago",
+    "text": "I was struggling with finding my design style, but this course made it so easy. Now I landed my first paying client."
+  },
+  {
+    "name": "Isabella C.",
+    "rating": 5,
+    "date": "7 months ago",
+    "text": "As a DIY homeowner, I found this course practical. The part about warm vs cool tones was definitely my favorite."
+  },
+  {
+    "name": "Victoria K.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I didn't expect it to be this detailed! The lessons on 3D rendering with Coohom and 3D rendering with Coohom gave me the exact skills I needed to redesigned my living room beautifully."
+  },
+  {
+    "name": "Addison R.",
+    "rating": 5,
+    "date": "19 days ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on wall treatments is a masterclass."
+  },
+  {
+    "name": "Raymond B.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "If you want to understand lighting design, this is it. It is fantastic and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Anthony F.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained floor planning finally made sense to me. As a design enthusiast, I am very impressed."
+  },
+  {
+    "name": "Avery D.",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "I really loved the section on architectural symbols. It helped me so much—I feel confident charging what I'm worth."
+  },
+  {
+    "name": "Nora W.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "I was struggling with knowing how to start a business, but this course made it so easy. Now I landed my first paying client."
+  },
+  {
+    "name": "Stella G.",
+    "rating": 5,
+    "date": "6 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on color psychology and focal points gave me the exact skills I needed to started my own side hustle."
+  },
+  {
+    "name": "Daniel W.",
+    "rating": 5,
+    "date": "8 months ago",
+    "text": "If you want to understand floor planning, this is it. It is incredibly clear and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Alexander W.",
+    "rating": 4,
+    "date": "3 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained design principles finally made sense to me. As a design enthusiast, I am very impressed."
+  },
+  {
+    "name": "Frank C.",
+    "rating": 5,
+    "date": "8 days ago",
+    "text": "I was struggling with understanding clearance space, but this course made it so easy. Now I understand exactly where to place furniture."
+  },
+  {
+    "name": "Patrick T.",
+    "rating": 5,
+    "date": "4 months ago",
+    "text": "Best investment I made! The Coohom tutorial was game-changing. I already impress my real estate clients easily."
+  },
+  {
+    "name": "Stephen N.",
+    "rating": 5,
+    "date": "2 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained door treatments finally made sense to me. As a aspiring interior designer, I am very impressed."
+  },
+  {
+    "name": "Isabella L.",
+    "rating": 5,
+    "date": "5 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on architectural symbols is a masterclass."
+  },
+  {
+    "name": "Hannah Q.",
+    "rating": 5,
+    "date": "4 days ago",
+    "text": "Best investment I made! The Coohom tutorial was easy to follow. I already can finally create realistic 3D mockups."
+  },
+  {
+    "name": "Frank X.",
+    "rating": 4,
+    "date": "1 weeks ago",
+    "text": "I didn't expect it to be this detailed! The lessons on standard furniture dimensions and door treatments gave me the exact skills I needed to create professional floor plans."
+  },
+  {
+    "name": "Jessica B.",
+    "rating": 5,
+    "date": "3 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on focal points and door treatments gave me the exact skills I needed to feel confident charging what I'm worth."
+  },
+  {
+    "name": "Anthony J.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Highly recommend! Very game-changing content and delivery. door treatments was what I needed most."
+  },
+  {
+    "name": "Layla N.",
+    "rating": 5,
+    "date": "3 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on handling low ceilings is a masterclass."
+  },
+  {
+    "name": "Ronald L.",
+    "rating": 5,
+    "date": "4 days ago",
+    "text": "As a design enthusiast, I found this course easy to follow. The part about clearance spaces was definitely my favorite."
+  },
+  {
+    "name": "Evelyn Y.",
+    "rating": 5,
+    "date": "2 days ago",
+    "text": "I was struggling with finding my design style, but this course made it so easy. Now I landed my first paying client."
+  },
+  {
+    "name": "Brooklyn D.",
+    "rating": 5,
+    "date": "12 days ago",
+    "text": "I was struggling with visualizing the final result, but this course made it so easy. Now I saved thousands on my own renovation."
+  },
+  {
+    "name": "Harper L.",
+    "rating": 4,
+    "date": "5 months ago",
+    "text": "Highly recommend! Very game-changing content and delivery. design principles was what I needed most."
+  },
+  {
+    "name": "Edward M.",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "I was struggling with choosing the right colors, but this course made it so easy. Now I stop second-guessing my color choices."
+  },
+  {
+    "name": "Mia X.",
+    "rating": 5,
+    "date": "11 months ago",
+    "text": "As a design enthusiast, I found this course practical. The part about standard furniture dimensions was definitely my favorite."
+  },
+  {
+    "name": "James P.",
+    "rating": 5,
+    "date": "5 months ago",
+    "text": "Best investment I made! The Coohom tutorial was fantastic. I already communicate value to clients effectively."
+  },
+  {
+    "name": "Frank Y.",
+    "rating": 4,
+    "date": "1 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on standard furniture dimensions is a masterclass."
+  },
+  {
+    "name": "Layla X.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Highly recommend! Very brilliant content and delivery. overcoming architectural defects was what I needed most."
+  },
+  {
+    "name": "Jacob Y.",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "As a contractor, I found this course practical. The part about warm vs cool tones was definitely my favorite."
+  },
+  {
+    "name": "George Z.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "I was struggling with communicating with clients, but this course made it so easy. Now I create professional floor plans."
+  },
+  {
+    "name": "Justin Z.",
+    "rating": 5,
+    "date": "17 days ago",
+    "text": "Best investment I made! The Coohom tutorial was valuable. I already create professional floor plans."
+  },
+  {
+    "name": "Avery O.",
+    "rating": 5,
+    "date": "10 days ago",
+    "text": "Best investment I made! The Coohom tutorial was fantastic. I already stop second-guessing my color choices."
+  },
+  {
+    "name": "Audrey Y.",
+    "rating": 5,
+    "date": "1 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on building a portfolio and color alchemy gave me the exact skills I needed to started my own side hustle."
+  },
+  {
+    "name": "Stephen K.",
+    "rating": 5,
+    "date": "18 days ago",
+    "text": "Highly recommend! Very game-changing content and delivery. building a portfolio was what I needed most."
+  },
+  {
+    "name": "Ronald Q.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "If you want to understand color psychology, this is it. It is practical and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Layla G.",
+    "rating": 4,
+    "date": "3 months ago",
+    "text": "This course completely changed how I look at door treatments. Ohman is easy to follow!"
+  },
+  {
+    "name": "Eric R.",
+    "rating": 5,
+    "date": "9 months ago",
+    "text": "As a property flipper, I found this course practical. The part about architectural symbols was definitely my favorite."
+  },
+  {
+    "name": "Camila F.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "If you want to understand color alchemy, this is it. It is eye-opening and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Jacob R.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on door treatments is a masterclass."
+  },
+  {
+    "name": "Frank X.",
+    "rating": 4,
+    "date": "17 days ago",
+    "text": "Best investment I made! The Coohom tutorial was comprehensive. I already can finally create realistic 3D mockups."
+  },
+  {
+    "name": "Aria B.",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "If you want to understand wall treatments, this is it. It is practical and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Joshua H.",
+    "rating": 5,
+    "date": "11 months ago",
+    "text": "If you want to understand standard furniture dimensions, this is it. It is game-changing and gets straight to the point without boring academic fluff."
+  },
+  {
+    "name": "Natalie E.",
+    "rating": 5,
+    "date": "17 days ago",
+    "text": "I didn't expect it to be this detailed! The lessons on 360° panoramas and overcoming architectural defects gave me the exact skills I needed to redesigned my living room beautifully."
+  },
+  {
+    "name": "Gregory V.",
+    "rating": 4,
+    "date": "1 weeks ago",
+    "text": "Best investment I made! The Coohom tutorial was valuable. I already understand exactly where to place furniture."
+  },
+  {
+    "name": "Eric C.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained wall treatments finally made sense to me. As a stay-at-home mom, I am very impressed."
+  },
+  {
+    "name": "Madison T.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on finding and retaining clients is a masterclass."
+  },
+  {
+    "name": "Olivia G.",
+    "rating": 5,
+    "date": "3 weeks ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained handling low ceilings finally made sense to me. As a design enthusiast, I am very impressed."
+  },
+  {
+    "name": "David Z.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I really loved the section on warm vs cool tones. It helped me so much—I understand standard architectural drawings."
+  },
+  {
+    "name": "Aria X.",
+    "rating": 5,
+    "date": "1 weeks ago",
+    "text": "Highly recommend! Very comprehensive content and delivery. standard furniture dimensions was what I needed most."
+  },
+  {
+    "name": "Daniel W.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained color alchemy finally made sense to me. As a real estate agent, I am very impressed."
+  },
+  {
+    "name": "Amelia N.",
+    "rating": 5,
+    "date": "1 days ago",
+    "text": "I was struggling with choosing the right colors, but this course made it so easy. Now I impress my real estate clients easily."
+  },
+  {
+    "name": "Sophia S.",
+    "rating": 4,
+    "date": "10 days ago",
+    "text": "This course completely changed how I look at lighting design. Ohman is incredibly clear!"
+  },
+  {
+    "name": "Brian X.",
+    "rating": 5,
+    "date": "5 months ago",
+    "text": "I was struggling with understanding clearance space, but this course made it so easy. Now I feel confident charging what I'm worth."
+  },
+  {
+    "name": "Samuel S.",
+    "rating": 4,
+    "date": "1 weeks ago",
+    "text": "This course completely changed how I look at architectural symbols. Ohman is brilliant!"
+  },
+  {
+    "name": "Nicholas R.",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "As a furniture store owner, I found this course valuable. The part about warm vs cool tones was definitely my favorite."
+  },
+  {
+    "name": "Jacob Y.",
+    "rating": 4,
+    "date": "6 months ago",
+    "text": "I didn't expect it to be this detailed! The lessons on building a portfolio and warm vs cool tones gave me the exact skills I needed to communicate value to clients effectively."
+  },
+  {
+    "name": "Abigail T.",
+    "rating": 5,
+    "date": "3 days ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained warm vs cool tones finally made sense to me. As a creative professional, I am very impressed."
+  },
+  {
+    "name": "Steven P.",
+    "rating": 5,
+    "date": "1 months ago",
+    "text": "As a contractor, I found this course valuable. The part about clearance spaces was definitely my favorite."
+  },
+  {
+    "name": "Leah K.",
+    "rating": 5,
+    "date": "6 months ago",
+    "text": "Ohman Atwani is an excellent instructor. The way he explained rhythm and repetition finally made sense to me. As a furniture store owner, I am very impressed."
+  },
+  {
+    "name": "Aria K.",
+    "rating": 5,
+    "date": "2 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on color psychology is a masterclass."
+  },
+  {
+    "name": "Zoey X.",
+    "rating": 5,
+    "date": "16 days ago",
+    "text": "I was struggling with using complex 3D software, but this course made it so easy. Now I understand exactly where to place furniture."
+  },
+  {
+    "name": "Nora U.",
+    "rating": 4,
+    "date": "4 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on focal points is a masterclass."
+  },
+  {
+    "name": "Jonathan L.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I really loved the section on color alchemy. It helped me so much—I know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Stella A.",
+    "rating": 4,
+    "date": "20 days ago",
+    "text": "I was struggling with using complex 3D software, but this course made it so easy. Now I communicate value to clients effectively."
+  },
+  {
+    "name": "Amanda A.",
+    "rating": 5,
+    "date": "2 weeks ago",
+    "text": "I was struggling with understanding clearance space, but this course made it so easy. Now I know how to deal with awkward room sizes."
+  },
+  {
+    "name": "Benjamin E.",
+    "rating": 4,
+    "date": "4 months ago",
+    "text": "I've taken a lot of courses but this one actually delivers. The module on wall treatments is a masterclass."
+  }
+]
